@@ -559,6 +559,66 @@
      "u": "https://www.tipranks.com/news/article/top-guggenheim-analyst-upgrades-crowdstrike-stock-crwd-to-buy-after-zscaler-mega-deal"
     }
    ]
+  },
+  {
+   "t": "VRT",
+   "on": "2026-12-01",
+   "kind": "est",
+   "dir": "up",
+   "effect": "both",
+   "review": false,
+   "what": "2027 年 EPS 一致预期 30 天上调约 8%，股价同期跌约 19%",
+   "why": "上调大多发生在 11 月第一周，是 10/28 财报和第三次上调全年指引后的修正；之后到 12/1 只再上调约 2%，30 天 27 次上调、0 次下调。公司 11/13 把季度股息提高 60%，没有新的指引变化；股价下跌来自 AI 电力和数据中心板块整体回落，按 2027 年 EPS 算的前瞻市盈率由约 25 倍降到约 19 倍。盈利预期上升、倍数下降，两者都在动，区间此前已标待复核，这次不因此单独改动。",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Vertiv Just Raised Its Dividend 60%, but the AI Stock Still Yields Only 0.23%",
+     "u": "https://247wallst.com/investing/2026/11/25/vertiv-just-raised-its-dividend-60-but-the-ai-stock-still-yields-only-0-23/"
+    },
+    {
+     "t": "TIKR · Vertiv Just Dropped 27% in a Month and Sits 53% Below Its May High",
+     "u": "https://www.tikr.com/blog/vertiv-just-dropped-12-in-a-week-and-sits-51-below-its-may-high-time-to-sell-or-load-up"
+    }
+   ]
+  },
+  {
+   "t": "GOOGL",
+   "on": "2026-12-01",
+   "kind": "est",
+   "dir": "down",
+   "effect": "eps",
+   "review": false,
+   "what": "2026 年 EPS 一致预期 30 天下调约 5%，仍是 SpaceX 持股的账面亏损",
+   "why": "下调集中在 11 月第一周：SpaceX 股价 11/5 收于约 $124，比 9 月底低约 18%，分析师把四季度的持股重估亏损计入 GAAP EPS；之后 7 天只变了约 −0.2%。11/19 前后 SpaceX 股价回到约 $145，如果年底维持在这一水平，账面亏损会比预期小，这项预期可能回调。2027 年 EPS 30 天只变了约 −2%，云业务和资本开支假设没有变化，区间不复核。",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Google's SpaceX Stake Lost More Than $10 Billion in Value Last Quarter",
+     "u": "https://247wallst.com/investing/2026/11/19/googles-spacex-stake-lost-more-than-10-billion-in-value-last-quarter-while-its-share-count-edged-up/"
+    },
+    {
+     "t": "FinanceFeeds · Alphabet SpaceX Stake at $68.6B as Google Pays $920M a Month",
+     "u": "https://financefeeds.com/alphabet-expands-spacex-stake-to-nearly-69-billion-with-4-million-additional-shares/"
+    }
+   ]
+  },
+  {
+   "t": "GEV",
+   "on": "2026-12-01",
+   "kind": "est",
+   "dir": "up",
+   "effect": "both",
+   "review": false,
+   "what": "2027 年 EPS 一致预期 30 天上调约 7%，股价同期跌约 10%",
+   "why": "上调大多在 11 月第一周，是三季报后的修正：订单同比增约 96%，积压订单约 1970 亿美元，全年自由现金流指引上调，回购授权翻倍到 200 亿美元；30 天 19 次上调、4 次下调。之后没有新的指引变化；股价回落来自利率上行和市场对数据中心融资的担忧，按 2027 年 EPS 算的前瞻市盈率由约 35 倍降到约 30 倍。盈利预期和倍数都在动，区间此前已标待复核，这次不单独改动。",
+   "src": [
+    {
+     "t": "24/7 Wall St. · GE Vernova Dropped Another 11% This Month",
+     "u": "https://247wallst.com/investing/2026/11/27/ge-vernova-dropped-another-11-this-month-it-will-gain-95-within-12-months-predicts-one-wall-street-pro/"
+    },
+    {
+     "t": "Simply Wall St · Why Did GE Vernova (GEV) Shares Jump After Its Latest Update?",
+     "u": "https://simplywall.st/stocks/us/capital-goods/nyse-gev/ge-vernova/news/why-did-ge-vernova-gev-shares-jump-after-its-latest-update"
+    }
+   ]
   }
  ]
 }

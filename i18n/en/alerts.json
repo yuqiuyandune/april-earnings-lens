@@ -341,6 +341,42 @@
      "t": "TipRanks · Top Guggenheim Analyst Upgrades CrowdStrike Stock (CRWD) to Buy After Zscaler Mega-Deal"
     }
    ]
+  },
+  {
+   "what": "2027 EPS consensus up about 8% in 30 days while the stock fell about 19%",
+   "why": "Most of the increase came in the first week of November, as analysts caught up with the October 28 report and the third raise to full-year guidance; from then to December 1 estimates rose only about 2% more, with 27 upward revisions and none down in 30 days. On November 13 the company raised its quarterly dividend 60%, with no new guidance change. The stock fell with the wider AI power and data-center group, taking the forward P/E on 2027 EPS from about 25x to about 19x. Earnings expectations rose and the multiple fell, so both moved; our zone was already under review and is not changed for this.",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Vertiv Just Raised Its Dividend 60%, but the AI Stock Still Yields Only 0.23%"
+    },
+    {
+     "t": "TIKR · Vertiv Just Dropped 27% in a Month and Sits 53% Below Its May High"
+    }
+   ]
+  },
+  {
+   "what": "2026 EPS consensus down about 5% in 30 days, still from the mark-to-market loss on the SpaceX stake",
+   "why": "The cut came in the first week of November: SpaceX closed at about $124 on November 5, about 18% below the end of September, and analysts put a fourth-quarter revaluation loss into GAAP EPS; over the last 7 days the estimate moved only about -0.2%. Around November 19 SpaceX was back near $145, so if it holds there at year end the loss would be smaller than expected and this estimate could move back up. 2027 EPS moved only about -2% in 30 days; our cloud and capex assumptions are unchanged, so no zone review.",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Google's SpaceX Stake Lost More Than $10 Billion in Value Last Quarter"
+    },
+    {
+     "t": "FinanceFeeds · Alphabet SpaceX Stake at $68.6B as Google Pays $920M a Month"
+    }
+   ]
+  },
+  {
+   "what": "2027 EPS consensus up about 7% in 30 days while the stock fell about 10%",
+   "why": "Most of the increase came in the first week of November, after the third-quarter report: orders up about 96%, backlog about $197B, a higher full-year free cash flow outlook and a buyback authorization doubled to $20B; 19 upward and 4 downward revisions in 30 days. There has been no new guidance since. The stock fell on higher rates and worries about data-center financing, taking the forward P/E on 2027 EPS from about 35x to about 30x. Both earnings expectations and the multiple moved; our zone was already under review and is not changed for this.",
+   "src": [
+    {
+     "t": "24/7 Wall St. · GE Vernova Dropped Another 11% This Month"
+    },
+    {
+     "t": "Simply Wall St · Why Did GE Vernova (GEV) Shares Jump After Its Latest Update?"
+    }
+   ]
   }
  ]
 }
