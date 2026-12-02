@@ -377,6 +377,33 @@
      "t": "Simply Wall St · Why Did GE Vernova (GEV) Shares Jump After Its Latest Update?"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 8% in 30 days while the stock fell about 30%",
+   "why": "Almost all of the increase came in the first week of November, as analysts worked in the October 29 report and next-quarter guidance; over the last 7 days it slipped about 1%. On a split-adjusted basis there were 15 upward and 3 downward revisions in 30 days. What is new: on November 19 TrendForce forecast NAND contract prices flat to down 5% in the first quarter of 2027, with broad price cuts possible from the second quarter, which is the contract-price signal our report flagged. The forward P/E on FY2028 EPS fell from about 4x to about 2.6x, so the multiple did most of the moving. This could change the revenue and gross-margin assumptions in our base case, so the zone is now under review.",
+   "src": [
+    {
+     "t": "SEC · Sandisk Form 8-K (Oct 29, 2026): results and 8-for-1 stock split"
+    },
+    {
+     "t": "TradingKey · SanDisk Stock Price Forecast: TrendForce Sees 1Q27 NAND Contract Prices Flat to Down 5%"
+    },
+    {
+     "t": "Tradingpedia · SanDisk Slides as AI Probe Fears Meet Soft NAND View"
+    }
+   ]
+  },
+  {
+   "what": "2027 EPS consensus up about 8% in 30 days, still the revision after the November 2 report",
+   "why": "The revisions came mostly in the first week after the report: full-year revenue growth guidance was raised to about 91%, and US commercial revenue passed US government revenue for the first time. Our daily record shows only about 2% more since November 8 and no change since November 16; the data source's 7-days-ago value is stuck at the old level, so it shows as a 7-day move. The stock is back near its pre-report level, and the forward P/E on 2027 EPS fell from about 76x to about 71x. There is no new fundamental information, so the zone is unchanged.",
+   "src": [
+    {
+     "t": "Palantir: Q3 2026 earnings release (SEC 8-K)"
+    },
+    {
+     "t": "24/7 Wall St. · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?"
+    }
+   ]
   }
  ]
 }

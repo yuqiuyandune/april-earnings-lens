@@ -619,6 +619,50 @@
      "u": "https://simplywall.st/stocks/us/capital-goods/nyse-gev/ge-vernova/news/why-did-ge-vernova-gev-shares-jump-after-its-latest-update"
     }
    ]
+  },
+  {
+   "t": "SNDK",
+   "on": "2026-12-02",
+   "kind": "est",
+   "dir": "up",
+   "effect": "both",
+   "review": true,
+   "what": "FY2028 EPS 一致预期 30 天上调约 8%，股价同期跌约 30%",
+   "why": "上调几乎都在 11 月第一周，是 10 月 29 日财报和下季指引的滞后消化，之后 7 天反而微降约 1%；按拆股后口径算，30 天上调 15 家、下调 3 家。新变化是 TrendForce 11 月 19 日预计 2027 年一季度 NAND 合约价持平到下跌 5%，二季度起可能全面降价，正是我们在报告里列出的“合约价转跌”信号；按 FY2028 EPS 算的前瞻市盈率由约 4 倍降到约 2.6 倍，跌的主要是倍数。这可能改变基准情景的营收和毛利率假设，区间改为待复核。",
+   "src": [
+    {
+     "t": "SEC · Sandisk Form 8-K (Oct 29, 2026): results and 8-for-1 stock split",
+     "u": "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026068243/sndk-20261029.htm"
+    },
+    {
+     "t": "TradingKey · SanDisk Stock Price Forecast: TrendForce Sees 1Q27 NAND Contract Prices Flat to Down 5%",
+     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262315655-sandisk-stock-forecast-8-for-1-stock-split-nand-price-outlook-tradingkey"
+    },
+    {
+     "t": "Tradingpedia · SanDisk Slides as AI Probe Fears Meet Soft NAND View",
+     "u": "https://www.tradingpedia.com/2026/12/02/sandisk-slides-as-ai-probe-fears-meet-soft-nand-view/"
+    }
+   ]
+  },
+  {
+   "t": "PLTR",
+   "on": "2026-12-02",
+   "kind": "est",
+   "dir": "up",
+   "effect": "eps",
+   "review": false,
+   "what": "2027 年 EPS 一致预期 30 天上调约 8%，仍是 11 月 2 日财报后的修正",
+   "why": "修正集中在财报后第一周：全年营收增长指引上调到约 91%，美国商业收入首次超过美国政府收入。我们的每日记录显示 11 月 8 日以来只多了约 2%，11 月 16 日起没有再变；数据源里“7 天前”的数值停在旧值，所以显示为 7 天变化。股价已回到财报前附近，按 2027 年 EPS 算的前瞻市盈率由约 76 倍降到约 71 倍；没有新的基本面信息，区间不变。",
+   "src": [
+    {
+     "t": "Palantir：2026 Q3 财报新闻稿（SEC 8-K）",
+     "u": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
+    },
+    {
+     "t": "24/7 Wall St. · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?",
+     "u": "https://247wallst.com/investing/2026/11/27/palantir-raised-its-2026-growth-outlook-to-91-could-the-stock-have-more-room-to-run/"
+    }
+   ]
   }
  ]
 }
