@@ -404,6 +404,21 @@
      "t": "24/7 Wall St. · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?"
     }
    ]
+  },
+  {
+   "what": "2027 EPS consensus down about 16% in 30 days, still the cut after the October 29 report",
+   "why": "Almost all of the cut came in the first week of November, driven by the weak guidance and PC slowdown already explained on November 13; our daily record shows only about 0.5% more since November 8, with 35 cuts and 5 raises in 30 days. News since then leans positive: a multiyear Xeon supply and EMIB packaging agreement with Microsoft on November 18, the company saying on December 1 that custom chips run above a $5B annual rate, and a report that Tesla discussed using Intel as a foundry if Terafab falls behind, with no agreement. Estimates fell while the stock held, so the forward P/E on 2027 EPS rose from about 28x to about 35x. This news is not yet enough to change the fundamentals, so the zone is unchanged.",
+   "src": [
+    {
+     "t": "Intel Newsroom · Microsoft and Intel Deepen Collaboration to Deliver Differentiated Azure Infrastructure"
+    },
+    {
+     "t": "24/7 Wall St. · Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?"
+    },
+    {
+     "t": "Gotrade · Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)"
+    }
+   ]
   }
  ]
 }

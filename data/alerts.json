@@ -663,6 +663,30 @@
      "u": "https://247wallst.com/investing/2026/11/27/palantir-raised-its-2026-growth-outlook-to-91-could-the-stock-have-more-room-to-run/"
     }
    ]
+  },
+  {
+   "t": "INTC",
+   "on": "2026-12-03",
+   "kind": "est",
+   "dir": "down",
+   "effect": "both",
+   "review": false,
+   "what": "2027 年 EPS 一致预期 30 天下调约 16%，仍是 10 月 29 日财报后的下调",
+   "why": "下调几乎都在 11 月第一周，原因是财报给的弱指引和 PC 放缓，11 月 13 日已说明；我们的每日记录显示 11 月 8 日以来只再降约 0.5%，30 天下调 35 次、上调 5 次。之后的新消息偏正面：11 月 18 日与微软签多年至强供货和 EMIB 封装协议，12 月 1 日公司说定制芯片年化收入超过 50 亿美元，另有报道称特斯拉谈过在 Terafab 进度落后时找英特尔代工，但没有协议。盈利预期降了而股价持平，按 2027 年 EPS 算的前瞻市盈率由约 28 倍升到约 35 倍；这些消息还不足以改变基本面，区间不变。",
+   "src": [
+    {
+     "t": "Intel Newsroom · Microsoft and Intel Deepen Collaboration to Deliver Differentiated Azure Infrastructure",
+     "u": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html"
+    },
+    {
+     "t": "24/7 Wall St. · Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?",
+     "u": "https://247wallst.com/investing/2026/12/02/intel-is-down-58-from-its-52-week-high-is-intc-stock-destined-to-double-in-2027/"
+    },
+    {
+     "t": "Gotrade · Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)",
+     "u": "https://www.heygotrade.com/en/news/intel-intc-stock-news-december-3-2026/"
+    }
+   ]
   }
  ]
 }
