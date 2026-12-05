@@ -419,6 +419,42 @@
      "t": "Gotrade · Intel Stock (INTC) Falls 3.3% as Chip Stocks Slide (Dec 2)"
     }
    ]
+  },
+  {
+   "what": "CLSA raised its rating from Hold to Outperform",
+   "why": "The publicly reported reason is a possible all-stock merger between Tesla and SpaceX, in which CLSA expects Tesla holders to receive a premium; reports also say it lowered its profit forecast for the car business, so the upgrade is not about cars. The merger has no timetable or formal terms yet. Consensus 2027 EPS moved only about −0.6% over 30 days, so what moved is the multiple; the stock rose about 3.4% that day. We have no zone for TSLA, so there is nothing to review.",
+   "src": [
+    {
+     "t": "EconoTimes · CLSA Upgrades Tesla as SpaceX Merger Possibility Rises"
+    },
+    {
+     "t": "CNBC · A potential SpaceX merger makes Tesla a buy, says CLSA"
+    }
+   ]
+  },
+  {
+   "what": "Scotiabank raised its rating from Sector Perform to Sector Outperform",
+   "why": "The publicly reported reason is a change in risk and reward: worries about the AI build-out remain, but the share price already reflects its cost without credit for what it could earn; the core ad business grew about 26% in the third quarter, the fastest among large internet companies. Consensus 2027 EPS moved only about −0.6% over 30 days, so what moved is the multiple; the stock rose about 2.3% that day. The reasons do not change the assumptions behind our zone, so no review.",
+   "src": [
+    {
+     "t": "Yahoo Finance · Scotiabank Just Upgraded Meta. Here's What Changed"
+    },
+    {
+     "t": "TipRanks · Meta Platforms upgraded to Outperform from Sector Perform at Scotiabank"
+    }
+   ]
+  },
+  {
+   "what": "Rothschild & Co Redburn cut its rating from Buy to Neutral",
+   "why": "The publicly reported reason is long-term demand: its forecasts now largely leave out AI power demand beyond the second half of the decade, and it sees a possible gas turbine oversupply lasting into the 2030s; the market is also worried that OpenAI's revenue is growing more slowly than expected. Consensus 2027 EPS is up about 7% over 30 days and about 1% over 7 days, and does not yet reflect this view; the stock fell about 6.7% that day. The gas turbine order cycle is the core assumption behind our scenario prices; the zone was already under review, and this is added to the reasons.",
+   "src": [
+    {
+     "t": "GuruFocus · GE Vernova (GEV) Stock Falls 5.8% After Rothschild Redburn Downgrade to Neutral"
+    },
+    {
+     "t": "MarketBeat · GE Vernova (NYSE:GEV) Downgraded by Rothschild & Co Redburn to Neutral"
+    }
+   ]
   }
  ]
 }

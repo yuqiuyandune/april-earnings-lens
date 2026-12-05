@@ -687,6 +687,66 @@
      "u": "https://www.heygotrade.com/en/news/intel-intc-stock-news-december-3-2026/"
     }
    ]
+  },
+  {
+   "t": "TSLA",
+   "on": "2026-11-30",
+   "kind": "rating",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "CLSA 把评级从持有上调到优于大盘",
+   "why": "公开报道的理由是特斯拉可能和 SpaceX 以换股方式合并，CLSA 认为合并时特斯拉股东会拿到溢价；报道也提到它下调了汽车业务的利润预测，所以上调不是因为汽车业务。合并还没有时间表和正式条款。2027 年 EPS 一致预期 30 天只变了约 −0.6%，这次动的是估值倍数，当天股价涨约 3.4%。我们没有给 TSLA 设关注区间，不涉及复核。",
+   "src": [
+    {
+     "t": "EconoTimes · CLSA Upgrades Tesla as SpaceX Merger Possibility Rises",
+     "u": "https://econotimes.com/CLSA-Upgrades-Tesla-as-SpaceX-Merger-Possibility-Rises-1781744"
+    },
+    {
+     "t": "CNBC · A potential SpaceX merger makes Tesla a buy, says CLSA",
+     "u": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
+    }
+   ]
+  },
+  {
+   "t": "META",
+   "on": "2026-12-01",
+   "kind": "rating",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "Scotiabank 把评级从与板块持平上调到优于板块",
+   "why": "公开报道的理由是风险收益比变了：对 AI 建设投入的担心还在，但现在的股价已经计入了建设成本，没有算上它将来能赚的钱；核心广告业务三季度增长约 26%，是大型互联网公司里最快的。2027 年 EPS 一致预期 30 天只变了约 −0.6%，这次动的是估值倍数，当天股价涨约 2.3%。理由不改变区间背后的假设，区间不复核。",
+   "src": [
+    {
+     "t": "Yahoo Finance · Scotiabank Just Upgraded Meta. Here's What Changed",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-just-upgraded-meta-raised-042939366.html"
+    },
+    {
+     "t": "TipRanks · Meta Platforms upgraded to Outperform from Sector Perform at Scotiabank",
+     "u": "https://www.tipranks.com/news/the-fly/meta-platforms-upgraded-to-outperform-from-sector-perform-at-scotiabank-thefly-news"
+    }
+   ]
+  },
+  {
+   "t": "GEV",
+   "on": "2026-12-04",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "both",
+   "review": true,
+   "what": "Rothschild & Co Redburn 把评级从买入降到中性",
+   "why": "公开报道的理由是长期需求：它的预测基本不再计入 2020 年代后半段以后的 AI 用电需求，并认为燃气轮机可能供过于求到 2030 年代；同时市场又担心 OpenAI 收入增长慢于预期。2027 年 EPS 一致预期 30 天上调约 7%，近 7 天约 +1%，还没有反映这个看法；当天股价跌约 6.7%。燃气轮机订单周期正是我们情景价格的核心假设，区间原本就是待复核，这次加入复核理由。",
+   "src": [
+    {
+     "t": "GuruFocus · GE Vernova (GEV) Stock Falls 5.8% After Rothschild Redburn Downgrade to Neutral",
+     "u": "https://www.gurufocus.com/news/9240688/ge-vernova-gev-stock-falls-58-after-rothschild-redburn-downgrade-to-neutral"
+    },
+    {
+     "t": "MarketBeat · GE Vernova (NYSE:GEV) Downgraded by Rothschild & Co Redburn to Neutral",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-ge-vernova-nyse-gev-downgraded-by-rothschild-co-redburn-to-neutral-2026-12-04/"
+    }
+   ]
   }
  ]
 }
