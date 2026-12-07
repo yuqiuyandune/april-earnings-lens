@@ -747,6 +747,26 @@
      "u": "https://www.marketbeat.com/instant-alerts/analyst-ge-vernova-nyse-gev-downgraded-by-rothschild-co-redburn-to-neutral-2026-12-04/"
     }
    ]
+  },
+  {
+   "t": "AEHR",
+   "on": "2026-12-04",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "FY2028 EPS 一致预期显示 7 天上调约 22%，但这是数据源的旧比较值，近 7 天实际没有修正",
+   "why": "我们的每日记录显示一致预期从 11 月 9 日起一直是约 1.68 美元，这次触发和 11 月 18 日那条是同一次财报后修正，数据源的 7 天前数值没有更新。近 7 天的新消息是 12 月 1 日公司宣布获得 OpenLight Photonics 首个 FOX-XP 量产订单，用于硅光芯片，计划 2027 年二季度安装，没有披露金额，也没有改指引。当天股价涨约 17%，动的是倍数；单个新客户的一台设备还不足以改变情景假设，区间不复核。",
+   "src": [
+    {
+     "t": "Aehr Test Systems：获得 OpenLight Photonics 首个 FOX-XP 量产订单（2026-12-01）",
+     "u": "https://www.webull.com/news/16018419599549440"
+    },
+    {
+     "t": "StockStory · Why Is Aehr Test Systems (AEHR) Stock Soaring Today",
+     "u": "https://stockstory.org/us/stocks/nasdaq/aehr/news/why-up-down/why-is-aehr-test-systems-stock-soaring-today"
+    }
+   ]
   }
  ]
 }

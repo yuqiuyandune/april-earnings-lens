@@ -455,6 +455,18 @@
      "t": "MarketBeat · GE Vernova (NYSE:GEV) Downgraded by Rothschild & Co Redburn to Neutral"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus shows a ~22% rise over 7 days, but that is a stale comparison value at the data source; there was no actual revision in the past week",
+   "why": "Our daily records show consensus at about $1.68 since November 9, so this is the same post-earnings revision we explained on November 18; the source's 7-day-ago value has not updated. The new item this week is the December 1 announcement of a first FOX-XP production order from OpenLight Photonics, for silicon photonics, with installation planned for calendar Q2 2027; no dollar amount was disclosed and guidance was not changed. The stock rose about 17% that day, so the multiple moved; one system for one new customer is not enough to change our scenario assumptions, and the zone is not under review.",
+   "src": [
+    {
+     "t": "Aehr Test Systems: First FOX-XP production order from OpenLight Photonics (2026-12-01)"
+    },
+    {
+     "t": "StockStory · Why Is Aehr Test Systems (AEHR) Stock Soaring Today"
+    }
+   ]
   }
  ]
 }
