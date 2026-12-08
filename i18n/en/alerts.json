@@ -467,6 +467,45 @@
      "t": "StockStory · Why Is Aehr Test Systems (AEHR) Stock Soaring Today"
     }
    ]
+  },
+  {
+   "what": "FY2027 EPS consensus up about 3% in 7 days after the December 2 Q3 report; the stock fell about 6% over the same days",
+   "why": "Q3 adjusted EPS was $4.14, above expectations, and the company raised FY27 adjusted EPS guidance to $17.31–17.33, helped by a share count about 14% lower after the $25B accelerated buyback settled; FY28 consensus rose only about 0.5%. The stock fell because Q4 revenue is guided to grow 8–10%, constant-currency cRPO growth slows from 15% to about 10%, and a stronger dollar weighs on FY28 revenue; since the December 2 close it is down about 6% while the IGV software ETF fell about 2%, and the forward P/E on FY27 EPS dropped from about 11.5x to about 10.4x. Our base case assumes 10% FY28 growth, and the Q4 slowdown could undercut it, so the zone is under review and will be reset in the Q3 report.",
+   "src": [
+    {
+     "t": "Salesforce: FY27 third-quarter results release (2026-12-02)"
+    },
+    {
+     "t": "Constellation Research · Salesforce delivers strong Q3, Q4 outlook hit by strong US dollar"
+    },
+    {
+     "t": "PPC Land · Salesforce shares drop 11% after hours despite record $11.6bn quarter"
+    }
+   ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 24% in 30 days, still the raise after the November 3 report, with no new revisions in 3 weeks",
+   "why": "The raises came between November 11 and 17 and were explained on November 19; our daily record shows FY28 consensus at about $6.95 since November 17, and this trigger appears only because the 30-day comparison now predates the raise. Since then the multiple has moved: prosecutors reportedly subpoenaed Nvidia over the diversion of Super Micro products, Nvidia reportedly told partners to stop shipping servers to four Southeast Asian countries after new US license rules, and a December 4 report on OpenAI's revenue targets hit AI stocks. The stock is down about 19% since November 9 and trades at about 3.3x FY28 EPS; the zone stays under review.",
+   "src": [
+    {
+     "t": "TIKR · Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?"
+    },
+    {
+     "t": "StockStory · Super Micro (SMCI) Stock Trades Down, Here Is Why"
+    }
+   ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 13% in 30 days, still the raise after the November 4 report, with no new revisions in 3 weeks",
+   "why": "The raises came between November 10 and 17 and were explained on November 19; FY28 consensus has been about $15.8 since November 17. New since then: on November 19 the board authorized up to $2B of buybacks, more than the company's roughly $1.75B of cash; director Stephen Pagliuca bought about $52M of stock in the open market from November 20 to 25; and on December 1 Marvell's results and progress on its Lumentum deal lifted optical stocks. The stock is up about 11% since November 19 while the SMH semiconductor ETF fell about 5%, so the forward P/E on FY28 EPS rose from about 14x to about 15x and the multiple moved. The buyback and insider buying do not change our scenarios, so the zone is unchanged.",
+   "src": [
+    {
+     "t": "TIKR · Coherent Soars 41% in a Week as AI Optics Rebound and a Director Buys More Than $50 Million of Stock"
+    },
+    {
+     "t": "Trefis · Why Did Coherent Stock Move? (2026-12-02)"
+    }
+   ]
   }
  ]
 }

@@ -767,6 +767,70 @@
      "u": "https://stockstory.org/us/stocks/nasdaq/aehr/news/why-up-down/why-is-aehr-test-systems-stock-soaring-today"
     }
    ]
+  },
+  {
+   "t": "CRM",
+   "on": "2026-12-08",
+   "kind": "est",
+   "dir": "up",
+   "effect": "both",
+   "review": true,
+   "what": "FY2027 EPS 一致预期 7 天上调约 3%，来自 12 月 2 日三季报，股价同期跌约 6%",
+   "why": "三季度调整后 EPS 4.14 美元，高于市场预期；公司把 FY27 调整后 EPS 指引提高到 17.31–17.33 美元，部分来自 250 亿美元加速回购完成后股本减少约 14%，FY28 一致预期只升约 0.5%。股价下跌是因为四季度营收指引增长 8%–10%、按固定汇率的 cRPO 增速从 15% 降到约 10%，美元走强还会拖累 FY28 营收；12 月 2 日收盘以来跌约 6%，软件 ETF IGV 跌约 2%，按 FY27 EPS 算的前瞻市盈率由约 11.5 倍降到约 10.4 倍。我们的基准情景假设 FY28 增长 10%，四季度放缓可能动摇这个假设，区间设为待复核，在三季报解读里重写。",
+   "src": [
+    {
+     "t": "Salesforce：FY27 第三季度业绩新闻稿（2026-12-02）",
+     "u": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+    },
+    {
+     "t": "Constellation Research · Salesforce delivers strong Q3, Q4 outlook hit by strong US dollar",
+     "u": "https://www.constellationr.com/insights/news/salesforce-delivers-strong-q3-q4-outlook-hit-strong-us-dollar"
+    },
+    {
+     "t": "PPC Land · Salesforce shares drop 11% after hours despite record $11.6bn quarter",
+     "u": "https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/"
+    }
+   ]
+  },
+  {
+   "t": "SMCI",
+   "on": "2026-12-08",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": true,
+   "what": "FY2028 EPS 一致预期 30 天上调约 24%，仍是 11 月 3 日财报后的上调，近 3 周没有新修正",
+   "why": "上调集中在 11 月 11 日到 17 日，11 月 19 日已说明；我们的每日记录显示 FY28 一致预期 11 月 17 日以来一直约 6.95 美元，这次触发是因为 30 天前的比较值落在上调之前。之后动的是倍数：据报道美国检方就超微产品流向问题向英伟达发出传票，另据报道英伟达因美国对东南亚四国的新许可规则，要求合作伙伴暂停向这些国家出货服务器；12 月 4 日 OpenAI 收入目标的报道又拖累 AI 股。股价 11 月 9 日以来跌约 19%，按 FY28 EPS 算的前瞻市盈率约 3.3 倍；区间继续待复核。",
+   "src": [
+    {
+     "t": "TIKR · Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
+     "u": "https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months"
+    },
+    {
+     "t": "StockStory · Super Micro (SMCI) Stock Trades Down, Here Is Why",
+     "u": "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/super-micro-stock-trades-down-here-is-why"
+    }
+   ]
+  },
+  {
+   "t": "COHR",
+   "on": "2026-12-08",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "FY2028 EPS 一致预期 30 天上调约 13%，仍是 11 月 4 日财报后的上调，近 3 周没有新修正",
+   "why": "上调集中在 11 月 10 日到 17 日，11 月 19 日已说明；FY28 一致预期 11 月 17 日以来一直约 15.8 美元。之后的新消息：11 月 19 日董事会批准最多 20 亿美元回购，超过公司账上约 17.5 亿美元现金；董事 Stephen Pagliuca 11 月 20–25 日在公开市场买入约 5200 万美元；12 月 1 日 Marvell 财报和收购 Lumentum 的进展带动光通信股反弹。股价 11 月 19 日以来约 +11%，半导体 ETF SMH 约 −5%，按 FY28 EPS 算的前瞻市盈率由约 14 倍升到约 15 倍，动的是倍数；回购和内部人买入不改变情景假设，区间不变。",
+   "src": [
+    {
+     "t": "TIKR · Coherent Soars 41% in a Week as AI Optics Rebound and a Director Buys More Than $50 Million of Stock",
+     "u": "https://www.tikr.com/blog/coherent-soars-33-in-a-week-as-ai-optics-rebound-and-a-director-buys-more-than-50-million-of-stock"
+    },
+    {
+     "t": "Trefis · Why Did Coherent Stock Move?（2026-12-02）",
+     "u": "https://www.trefis.com/stock/cohr/articles/630651/why-did-coherent-stock-move/2026-12-02"
+    }
+   ]
   }
  ]
 }
