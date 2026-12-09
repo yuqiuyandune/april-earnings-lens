@@ -506,6 +506,45 @@
      "t": "Trefis · Why Did Coherent Stock Move? (2026-12-02)"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 9% in 30 days, still the raise after the November 2 report, with no new raises in 3 weeks",
+   "why": "The raises came in the two weeks after the report and were explained on November 18; FY28 consensus has been about $24.0–24.1 since November 20 and slipped about 0.5% in the last 7 days. Since then the multiple moved: tech stocks pulled back on December 4, reportedly tied to OpenAI's November revenue falling short of its internal target, and optical stocks followed; T. Rowe Price reported on December 7 that its stake rose to about 10.9%. The stock is down about 3% since November 18 while the optical peers averaged about +5%, and the forward P/E on FY28 EPS slipped from about 13.3x to about 13.0x. There is no new fundamental news, so the zone is unchanged.",
+   "src": [
+    {
+     "t": "GuruFocus · Fabrinet (FN) Shares Slide 10% as Tech Selloff Hits Optical Manufacturer"
+    },
+    {
+     "t": "The Inference · T. Rowe Price rebuilt its Fabrinet stake to 10.9%"
+    }
+   ]
+  },
+  {
+   "what": "2027 EPS consensus up about 15% in 30 days, still the raise after the November 3 report; zone still under review",
+   "why": "The raise came from the company's 2027 revenue outlook of about $18.5B and was explained on November 18; 2027 consensus has been about $6.04 since November 20, and the trigger fired only because the 30-day comparison now falls before the raise. The new item is insider selling: CEO Jayshree Ullal's family trusts filed on December 2 to sell about $60M under a pre-set 10b5-1 plan, which does not change the fundamentals. The stock is roughly flat since November 18 and the forward P/E is still about 32x; the zone stays under review as explained on November 18.",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Arista's CEO Is Selling Another $60 Million of Stock"
+    },
+    {
+     "t": "MarketBeat · Arista Networks (NYSE:ANET) Stock Falls 2.5% on Insider Selling"
+    }
+   ]
+  },
+  {
+   "what": "2027 EPS consensus up about 10% in 30 days, mostly the raise after the November report, while the stock fell about 16%",
+   "why": "Most of the raise came on November 10–11 and was explained on November 18; it has added only about 1% since. On December 1 Marvell said on its call that large customers had moved to Ethernet and there is no longer a market for UALink switches, Credo's margin guide was soft, and trusts tied to the chairman filed to sell about $77M under 10b5-1 plans; the stock fell about 8% on December 2. Astera's shipping switches serve PCIe and NVLink Fusion, and our base case rests on Scorpio X with no UALink revenue, so the zone is unchanged; the forward P/E fell from about 30x to about 25x, so the multiple moved.",
+   "src": [
+    {
+     "t": "Trefis · What Moved Astera Labs Stock? (2026-12-03)"
+    },
+    {
+     "t": "Investing.com via Yahoo Finance · Astera Labs stock falls premarket on Credo margin outlook, insider filings"
+    },
+    {
+     "t": "Stocks Down Under · Astera Labs Stock Slides 10% as Marvell Flags Shift to Ethernet"
+    }
+   ]
   }
  ]
 }

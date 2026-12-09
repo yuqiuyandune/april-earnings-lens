@@ -831,6 +831,70 @@
      "u": "https://www.trefis.com/stock/cohr/articles/630651/why-did-coherent-stock-move/2026-12-02"
     }
    ]
+  },
+  {
+   "t": "FN",
+   "on": "2026-12-09",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "FY2028 EPS 一致预期 30 天上调约 9%，仍是 11 月 2 日财报后的上调，近 3 周没有新上调",
+   "why": "上调集中在财报后两周，11 月 18 日已说明；FY28 一致预期 11 月 20 日以来约 24.0–24.1 美元，近 7 天略降约 0.5%。之后动的是倍数：12 月 4 日科技股回调，据报道与 OpenAI 11 月收入低于内部目标有关，光模块板块跟跌；T. Rowe Price 12 月 7 日申报持股增至约 10.9%。股价 11 月 18 日以来约 −3%，光通信同行平均约 +5%，按 FY28 EPS 算的前瞻市盈率由约 13.3 倍降到约 13.0 倍，没有新的基本面消息，区间不变。",
+   "src": [
+    {
+     "t": "GuruFocus · Fabrinet (FN) Shares Slide 10% as Tech Selloff Hits Optical Manufacturer",
+     "u": "https://www.gurufocus.com/news/9240463/fabrinet-fn-shares-slide-10-as-tech-selloff-hits-optical-manufacturer"
+    },
+    {
+     "t": "The Inference · T. Rowe Price rebuilt its Fabrinet stake to 10.9%",
+     "u": "https://theinference.org/article/t-rowe-price-rebuilt-its-fabrinet-stake-to-10-9-as-the-stock-sat-59-below-its-high"
+    }
+   ]
+  },
+  {
+   "t": "ANET",
+   "on": "2026-12-09",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": true,
+   "what": "2027 年 EPS 一致预期 30 天上调约 15%，仍是 11 月 3 日财报后的上调，区间仍待复核",
+   "why": "上调来自公司给出的 2027 年约 185 亿美元营收展望，11 月 18 日已说明；2027 年一致预期 11 月 20 日以来一直约 6.04 美元，这次触发是因为 30 天前的比较值落在上调之前。之后的新消息是内部人卖出：CEO Jayshree Ullal 的家族信托 12 月 2 日按 10b5-1 预设计划申报出售约 6000 万美元，不改变基本面。股价和 11 月 18 日基本持平，前瞻市盈率约 32 倍没变；区间仍按 11 月 18 日的说明待复核。",
+   "src": [
+    {
+     "t": "24/7 Wall St. · Arista's CEO Is Selling Another $60 Million of Stock",
+     "u": "https://247wallst.com/investing/2026/12/03/aristas-ceo-is-selling-another-60-million-of-stock/"
+    },
+    {
+     "t": "MarketBeat · Arista Networks (NYSE:ANET) Stock Falls 2.5% on Insider Selling",
+     "u": "https://www.marketbeat.com/instant-alerts/price-arista-networks-nyse-anet-stock-falls-25-on-insider-selling-2026-12-07/"
+    }
+   ]
+  },
+  {
+   "t": "ALAB",
+   "on": "2026-12-09",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "2027 年 EPS 一致预期 30 天上调约 10%，主要是 11 月财报后的上调，股价同期跌约 16%",
+   "why": "上调大部分在 11 月 10–11 日，11 月 18 日已说明，之后只多了约 1%。12 月 1 日 Marvell 电话会说大客户转向以太网、UALink 交换芯片已没有市场，Credo 毛利率指引偏弱，董事长相关信托按 10b5-1 计划申报出售约 7700 万美元，股价 12 月 2 日跌约 8%。Astera 出货的交换芯片用于 PCIe 和 NVLink Fusion，我们的基准情景靠 Scorpio X，没有算 UALink，所以区间不变；前瞻市盈率由约 30 倍降到约 25 倍，动的是倍数。",
+   "src": [
+    {
+     "t": "Trefis · What Moved Astera Labs Stock?（2026-12-03）",
+     "u": "https://www.trefis.com/stock/alab/articles/631123/what-moved-astera-labs-stock/2026-12-03"
+    },
+    {
+     "t": "Investing.com via Yahoo Finance · Astera Labs stock falls premarket on Credo margin outlook, insider filings",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-stock-falls-premarket-135824551.html"
+    },
+    {
+     "t": "Stocks Down Under · Astera Labs Stock Slides 10% as Marvell Flags Shift to Ethernet",
+     "u": "https://stocksdownunder.com/astera-labs-stock-falls-marvell-ethernet/"
+    }
+   ]
   }
  ]
 }
