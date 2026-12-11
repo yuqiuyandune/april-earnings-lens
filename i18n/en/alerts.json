@@ -545,6 +545,21 @@
      "t": "Stocks Down Under · Astera Labs Stock Slides 10% as Marvell Flags Shift to Ethernet"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 4% on the 7-day comparison, still the raise after Q3; the stock fell about 17% this week and export-control fine risk is new",
+   "why": "The raise on paper is the revision after the November 17 Q3 report, explained on November 26; our daily record has shown consensus at about $16.6 since November 26, and this trigger comes from a low 7-day-ago value at the data source. The new news is on the fundamental side: the late-filed 10-Q says the company is reviewing whether deliveries of controlled products involving one customer complied with export rules, that fines are reasonably possible and could be material, and that internal controls have material weaknesses; Jensen Huang testified in a closed session of the House Intelligence Committee on December 10. Citi was reported to have cut its 2028 sales estimate, citing expected tighter controls on shipments through Southeast Asia, which consensus does not yet reflect; the stock closed at about $125.6 on December 10, a forward P/E of about 7.6x. Fines and tighter controls could change the fundamentals behind our zone, so it stays under review.",
+   "src": [
+    {
+     "t": "Gotrade · Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10)"
+    },
+    {
+     "t": "FinanceFeeds · Nvidia Stock $126: Lowest in 3 Weeks as Huang Testifies"
+    },
+    {
+     "t": "TradingKey · Nvidia Stock Nears 2026 Low After House Hearing"
+    }
+   ]
   }
  ]
 }

@@ -895,6 +895,30 @@
      "u": "https://stocksdownunder.com/astera-labs-stock-falls-marvell-ethernet/"
     }
    ]
+  },
+  {
+   "t": "NVDA",
+   "on": "2026-12-11",
+   "kind": "est",
+   "dir": "up",
+   "effect": "both",
+   "review": true,
+   "what": "FY2028 EPS 一致预期按 7 天比较上调约 4%，仍是三季报后的上调；本周股价跌约 17%，新增出口管制罚款风险",
+   "why": "数字上的上调来自 11 月 17 日三季报后的修正，11 月 26 日已说明；我们每天记录的一致预期从 11 月 26 日起一直约 16.6 美元，这次是数据源 7 天前的比较值偏低才触发。新消息在基本面一侧：公司延迟提交的 10-Q 说，正在审查涉及一个客户的受管制产品交付是否合规，罚款有合理可能且可能重大，内控存在重大缺陷；黄仁勋 12 月 10 日在众议院情报委员会闭门作证。Citi 公开报道下调了 2028 年销售预测，理由是预计东南亚出货管制收紧，一致预期还没反映；股价到 12 月 10 日收盘约 125.6 美元，前瞻市盈率约 7.6 倍。罚款和管制可能改变区间背后的基本面，区间维持待复核。",
+   "src": [
+    {
+     "t": "Gotrade · Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10)",
+     "u": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-11-2026/"
+    },
+    {
+     "t": "FinanceFeeds · Nvidia Stock $126: Lowest in 3 Weeks as Huang Testifies",
+     "u": "https://financefeeds.com/nvidia-nvda-stock-126-friday-lowest-close-since-november-20-huang-hearing-bull-134-bear-119/"
+    },
+    {
+     "t": "TradingKey · Nvidia Stock Nears 2026 Low After House Hearing",
+     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
+    }
+   ]
   }
  ]
 }
