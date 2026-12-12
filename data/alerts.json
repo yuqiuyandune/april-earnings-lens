@@ -919,6 +919,74 @@
      "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345635-nvidia-stock-nears-2026-low-nvda-124-50-house-hearing-december-11-2026-tradingkey"
     }
    ]
+  },
+  {
+   "t": "TSLA",
+   "on": "2026-12-07",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "multiple",
+   "review": false,
+   "what": "Baird 把评级从优于大盘降到中性，次日法国巴黎银行 Exane 从中性降到弱于大盘",
+   "why": "两家的公开理由相同：特斯拉 12 月 7 日申报说和 SpaceX 的合并谈判已经结束，双方没有谈拢价格等条款，之前计入的合并溢价没有了。Exane 10 月上调评级本来就是因为合并可能，这次撤回。2027 年 EPS 一致预期 7 天和 30 天都基本没变，动的是估值倍数；12 月 7 日股价跌约 10.4%，到 12 月 11 日累计跌约 15%。我们没有给 TSLA 设关注区间，不涉及复核。",
+   "src": [
+    {
+     "t": "TIKR · Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse",
+     "u": "https://www.tikr.com/blog/tesla-falls-3-as-bnp-paribas-downgrades-on-spacex-merger-collapse-analyst-sees-immense-pressure"
+    },
+    {
+     "t": "TIKR · Is Baird Wrong to Give Up on Tesla?",
+     "u": "https://www.tikr.com/blog/is-baird-wrong-to-give-up-on-tesla-wall-street-still-sees-423"
+    },
+    {
+     "t": "Crypto Briefing · Baird downgrades Tesla to neutral after SpaceX merger talks end",
+     "u": "https://cryptobriefing.com/baird-downgrades-tesla-neutral-375-target/"
+    }
+   ]
+  },
+  {
+   "t": "GEV",
+   "on": "2026-12-07",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "multiple",
+   "review": true,
+   "what": "摩根大通把评级从增持降到中性，是 Redburn 之后一周内第二家下调",
+   "why": "公开报道的理由是电力设备订单和自由现金流可能见顶：过去两年数据中心开发商下的燃气轮机订单可能已经覆盖了好几年的需求，客户预付款随交付减少，现金流会比营收先回落。2027 年 EPS 一致预期 7 天基本没变、30 天约 +1.6%，还没有跟着下调，动的是倍数；当天股价跌约 6.9%，到 12 月 11 日收盘约 $685，低于我们区间下沿 $700。订单周期是情景价格的核心假设，区间继续待复核。",
+   "src": [
+    {
+     "t": "Yahoo Finance · GE Vernova Sinks 7% on JPMorgan Downgrade",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-sinks-7-jpmorgan-154725688.html"
+    },
+    {
+     "t": "TIKR · Is JPMorgan Right About “Peaking Power Orders”?",
+     "u": "https://www.tikr.com/blog/ge-vernova-is-up-18-in-a-year-down-39-from-its-high-is-jpmorgan-right-about-peaking-power-orders"
+    }
+   ]
+  },
+  {
+   "t": "MOD",
+   "on": "2026-12-09",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "multiple",
+   "review": true,
+   "what": "三星宣布以每股 267.35 美元现金收购后，Baird、Oppenheimer、KeyBanc、Cantor Fitzgerald、William Blair 和 UBS 先后降到中性一档",
+   "why": "公司 12 月 8 日宣布和三星电子签署最终协议，全现金收购，股权价值约 145 亿美元，需要股东和 CFIUS 等监管批准，预计 2027 年年中完成。公开报道没有给出各家的具体理由，降级都在公告后两天内；在固定现金价格下，股价主要跟着交易能否完成走，不再跟着盈利走。FY2028 EPS 一致预期 30 天上调约 12%，但已不是股价的主要依据；股价从 12 月 4 日到 12 月 11 日涨约 77%，高于我们的基准情景价格。收购改变了区间的前提，区间待复核。",
+   "src": [
+    {
+     "t": "Modexus Solutions · Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+     "u": "https://investors.modine.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+    },
+    {
+     "t": "MarketScreener · Baird Downgrades Modine Manufacturing to Neutral From Outperform",
+     "u": "https://www.marketscreener.com/news/baird-downgrades-modine-manufacturing-to-neutral-from-outperform-267-price-target-ce7850dbd98af325"
+    },
+    {
+     "t": "MarketBeat · Modine Manufacturing (NYSE:MOD) Stock Dropped to Neutral by UBS Group",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-modine-manufacturing-nyse-mod-stock-dropped-to-neutral-by-ubs-group-2026-12-10/"
+    }
+   ]
   }
  ]
 }

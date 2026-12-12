@@ -560,6 +560,48 @@
      "t": "TradingKey · Nvidia Stock Nears 2026 Low After House Hearing"
     }
    ]
+  },
+  {
+   "what": "Baird cut the stock to Neutral from Outperform, and BNP Paribas Exane cut it to Underperform from Neutral the next day",
+   "why": "Both gave the same public reason: Tesla filed on December 7 that merger talks with SpaceX had ended without agreement on price and other terms, so the merger premium priced in earlier is gone. Exane's October upgrade was based on the merger possibility, and it has now reversed it. 2027 EPS consensus is essentially unchanged over 7 and 30 days, so the move is in the multiple; the stock fell about 10.4% on December 7 and about 15% in total through December 11. We have no zone for TSLA, so no review is involved.",
+   "src": [
+    {
+     "t": "TIKR · Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse"
+    },
+    {
+     "t": "TIKR · Is Baird Wrong to Give Up on Tesla?"
+    },
+    {
+     "t": "Crypto Briefing · Baird downgrades Tesla to neutral after SpaceX merger talks end"
+    }
+   ]
+  },
+  {
+   "what": "JPMorgan cut the stock to Neutral from Overweight, the second downgrade within a week after Redburn",
+   "why": "The publicly reported reason is that power equipment orders and free cash flow may be peaking: gas turbine orders placed by data center developers over the past two years may already cover several years of demand, and customer advances shrink as turbines ship, so cash flow would fall before revenue. 2027 EPS consensus is flat over 7 days and up about 1.6% over 30 days, so estimates have not followed and the move is in the multiple; the stock fell about 6.9% that day and closed near $685 on December 11, below our $700 zone floor. The order cycle is the core assumption behind our scenario prices, so the zone stays under review.",
+   "src": [
+    {
+     "t": "Yahoo Finance · GE Vernova Sinks 7% on JPMorgan Downgrade"
+    },
+    {
+     "t": "TIKR · Is JPMorgan Right About “Peaking Power Orders”?"
+    }
+   ]
+  },
+  {
+   "what": "After Samsung agreed to buy the company for $267.35 a share in cash, Baird, Oppenheimer, KeyBanc, Cantor Fitzgerald, William Blair and UBS all moved to a neutral-type rating",
+   "why": "On December 8 the company announced a definitive agreement for Samsung Electronics to buy it for cash, an equity value of about $14.5B, subject to shareholder and regulatory approvals including CFIUS, with closing expected in mid-2027. Public reports give no specific reasons from the firms, and all the downgrades came within two days of the announcement; with a fixed cash price, the stock now tracks whether the deal closes rather than earnings. FY2028 EPS consensus is up about 12% over 30 days, but it is no longer the main driver of the price; the stock rose about 77% from December 4 to December 11, above our base-case scenario price. The deal changes the basis of the zone, so the zone is under review.",
+   "src": [
+    {
+     "t": "Modexus Solutions · Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash"
+    },
+    {
+     "t": "MarketScreener · Baird Downgrades Modine Manufacturing to Neutral From Outperform"
+    },
+    {
+     "t": "MarketBeat · Modine Manufacturing (NYSE:MOD) Stock Dropped to Neutral by UBS Group"
+    }
+   ]
   }
  ]
 }
