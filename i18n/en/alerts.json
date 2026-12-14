@@ -602,6 +602,18 @@
      "t": "MarketBeat · Modine Manufacturing (NYSE:MOD) Stock Dropped to Neutral by UBS Group"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus up about 3.2% in 7 days, mostly a change in who is counted, not new upgrades",
+   "why": "On December 12 the number of analysts in the consensus fell from 10 to 9, and the consensus returned to exactly its December 1 value, which means one clearly lower estimate left the sample. The company has not updated guidance in this period; the only major event is Samsung's all-cash acquisition announced on December 8, and analysts often stop updating estimates after a deal is announced. The roughly 12% rise over 30 days also comes mainly from upgrades in late November, not from the deal. The zone was already set to review on December 9 because of the acquisition; this change does not affect it further.",
+   "src": [
+    {
+     "t": "Modexus Solutions · Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash"
+    },
+    {
+     "t": "24/7 Wall St. · Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium"
+    }
+   ]
   }
  ]
 }

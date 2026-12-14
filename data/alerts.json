@@ -987,6 +987,26 @@
      "u": "https://www.marketbeat.com/instant-alerts/analyst-modine-manufacturing-nyse-mod-stock-dropped-to-neutral-by-ubs-group-2026-12-10/"
     }
    ]
+  },
+  {
+   "t": "MOD",
+   "on": "2026-12-12",
+   "kind": "est",
+   "dir": "up",
+   "effect": "eps",
+   "review": false,
+   "what": "FY2028 EPS 一致预期 7 天上调约 3.2%，主要是统计口径变化，不是新的上调",
+   "why": "12 月 12 日参与统计的分析师从 10 家减到 9 家，一致预期回到 12 月 1 日的同一数值，说明是一个明显偏低的预测退出了统计。这段时间公司没有更新指引，唯一的大事是 12 月 8 日宣布的三星现金收购，收购公告后有分析师停止更新预测很常见。30 天约 +12% 也主要来自 11 月底的上调，不是收购带来的。区间已因收购在 12 月 9 日设为待复核，这次变化不另外影响区间。",
+   "src": [
+    {
+     "t": "Modexus Solutions · Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+     "u": "https://investors.modine.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx"
+    },
+    {
+     "t": "24/7 Wall St. · Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium",
+     "u": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
+    }
+   ]
   }
  ]
 }
