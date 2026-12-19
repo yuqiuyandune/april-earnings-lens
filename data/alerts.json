@@ -1007,6 +1007,110 @@
      "u": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
     }
    ]
+  },
+  {
+   "t": "GEV",
+   "on": "2026-12-14",
+   "kind": "rating",
+   "dir": "up",
+   "effect": "multiple",
+   "review": true,
+   "what": "花旗把评级从中性上调到买入，此前一周有两家机构下调",
+   "why": "公开报道的理由是股价反映的增长明显慢于它的预期：公司 9 月底积压订单约 1970 亿美元，2027 年可能上调长期目标。2027 年 EPS 一致预期 7 天基本没变，动的是倍数；公司 12 月 15 日又宣布季度股息从 0.50 美元提高到 1.00 美元，到 12 月 16 日收盘约 $767，回到我们区间内。花旗和 Redburn、摩根大通的分歧正是燃气轮机订单周期，也是情景价格的核心假设，区间继续待复核。",
+   "src": [
+    {
+     "t": "24/7 Wall St. · GE Vernova Stock Has 40% Upside, Citi Says",
+     "u": "https://247wallst.com/investing/2026/12/15/ge-vernova-stock-has-40-upside-citi-says/"
+    },
+    {
+     "t": "Crypto Briefing · GE Vernova shares rise 6% after Citi upgrades stock to buy",
+     "u": "https://cryptobriefing.com/ge-vernova-shares-rise-citi-upgrade/"
+    },
+    {
+     "t": "Unusual Whales · GE Vernova shares up 5.4% as it doubles its dividend and names CEO as chair",
+     "u": "https://unusualwhales.com/news/ge-vernova-stock-dividend-doubled-strazik-chair-2026-12-16"
+    }
+   ]
+  },
+  {
+   "t": "COHR",
+   "on": "2026-12-14",
+   "kind": "rating",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "美银把评级从中性上调到买入",
+   "why": "公开报道的理由是光通信需求：AI 集群变大，连接从铜缆转向光，2027 年产能基本订满，大客户已经订到 2028 年。FY2028 EPS 一致预期近一个月基本没变，股价同期涨约 27%，按 FY28 EPS 算的前瞻市盈率升到约 16 倍，动的是倍数。产能订满和长期协议已写在我们的财报解读里，区间不变；12 月 16 日收盘约 $259，高于区间，接近基准情景价格。",
+   "src": [
+    {
+     "t": "Investing.com · BofA Securities upgrades Coherent stock rating on AI networking demand",
+     "u": "https://ca.investing.com/news/stock-market-news/bofa-securities-upgrades-coherent-stock-rating-on-ai-networking-demand-93CH-5012088"
+    },
+    {
+     "t": "Yahoo Finance · Why Is Coherent Stock Climbing Today?",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-coherent-stock-climbing-today-144027213.html"
+    }
+   ]
+  },
+  {
+   "t": "APO",
+   "on": "2026-12-14",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "multiple",
+   "review": true,
+   "what": "TD Cowen 把评级从买入降到持有",
+   "why": "公开报道的理由是新的高管和合伙人薪酬方案：公司 12 月 8 日披露，2026 年将确认约 13.8 亿美元股权激励费用，约九成是新的业绩股票，股价 30 个交易日均价达到 220 美元才能兑现。费用集中在 2026 年，以后几年的利润可能显得偏高。2027 年 EPS 一致预期 7 天约 −0.1%，基本没动，动的是倍数；12 月 16 日收盘约 $106，在我们区间内。情景价格用的是 2028 年每股 ANI，要先弄清这笔费用怎么计入 ANI，区间设为待复核。",
+   "src": [
+    {
+     "t": "SEC · Apollo 8-K (2026-12-08)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001858681/000185868126000074/apo-20261208.htm"
+    },
+    {
+     "t": "GuruFocus · TD Cowen Downgrades Apollo (APO) to Hold on $1.38B Pay-Plan Charge",
+     "u": "https://www.gurufocus.com/news/9255083/td-cowen-downgrades-apollo-apo-to-hold-on-138b-payplan-charge"
+    }
+   ]
+  },
+  {
+   "t": "ETN",
+   "on": "2026-12-15",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "multiple",
+   "review": true,
+   "what": "富国银行把评级从增持降到与大盘持平，是 Wolfe Research 之后一周左右第二家下调",
+   "why": "公开报道的理由是估值：自由现金流收益率偏低，部分产品容易被替代；同一份 2027 年展望还因为利率较高、数据中心投资能持续多久不确定，下调了整个行业的基准市盈率。2027 年 EPS 一致预期 7 天约 −0.2%，基本没动，动的是倍数；当天股价跌约 3.5%，12 月 16 日收盘约 $315，在我们区间下沿附近。数据中心投资周期正是区间待复核的原因，继续待复核。",
+   "src": [
+    {
+     "t": "TradingView / Seeking Alpha · Lennox, nVent upgraded by Wells Fargo as valuation takes precedence in industrial outlook",
+     "u": "https://www.tradingview.com/news/seekingalpha:0d6d4653a094b:0-lennox-nvent-upgraded-by-wells-fargo-as-valuation-takes-precedence-in-industrial-outlook/"
+    },
+    {
+     "t": "MarketBeat · Eaton (NYSE:ETN) Shares Climb 5.3% - What's Next?",
+     "u": "https://www.marketbeat.com/instant-alerts/price-eaton-nyse-etn-shares-climb-53-whats-next-2026-12-17/"
+    }
+   ]
+  },
+  {
+   "t": "CRM",
+   "on": "2026-12-16",
+   "kind": "rating",
+   "dir": "down",
+   "effect": "both",
+   "review": true,
+   "what": "KeyBanc 把评级从与板块持平降到低于板块",
+   "why": "公开报道的理由是剔除收购后的增长在放慢、AI 竞争加剧，企业预算也在转向 AI、网络安全和硬件；它同时小幅下调了营收和自由现金流预测。FY2028 EPS 一致预期 7 天约 −0.1%，还没有跟着下调，目前主要动的是倍数；12 月 16 日收盘约 $157，比 12 月 8 日低约 15%，低于我们的悲观情景价格 $191。内生增长是基准情景的核心假设，区间继续待复核，在三季报解读里重写。",
+   "src": [
+    {
+     "t": "NewsBreak / Benzinga · Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+     "u": "https://www.newsbreak.com/benzinga-520061/5074223497649-salesforce-gets-a-wall-street-downgrade-as-growth-risks-mount"
+    },
+    {
+     "t": "Finexus · KeyBanc Cuts Salesforce to Underweight Amid AI-Driven Spend Shift and Slowing Organic Growth",
+     "u": "https://api.finexus.net/api/news/earnings/138910/html"
+    }
+   ]
   }
  ]
 }

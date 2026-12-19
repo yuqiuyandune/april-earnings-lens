@@ -614,6 +614,69 @@
      "t": "24/7 Wall St. · Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium"
     }
    ]
+  },
+  {
+   "what": "Citi raised its rating from Neutral to Buy, a week after two firms downgraded the stock",
+   "why": "The publicly reported reason is that the price assumes much slower growth than Citi expects: backlog was about $197B at the end of September, and long-term targets may be raised in 2027. 2027 EPS consensus is little changed over 7 days, so the multiple is what moved; on December 15 the company also raised its quarterly dividend from $0.50 to $1.00, and the stock closed near $767 on December 16, back inside our zone. Citi disagrees with Redburn and JPMorgan on the gas turbine order cycle, the core assumption in our scenario prices, so the zone stays under review.",
+   "src": [
+    {
+     "t": "24/7 Wall St. · GE Vernova Stock Has 40% Upside, Citi Says"
+    },
+    {
+     "t": "Crypto Briefing · GE Vernova shares rise 6% after Citi upgrades stock to buy"
+    },
+    {
+     "t": "Unusual Whales · GE Vernova shares up 5.4% as it doubles its dividend and names CEO as chair"
+    }
+   ]
+  },
+  {
+   "what": "BofA raised its rating from Neutral to Buy",
+   "why": "The publicly reported reason is optical demand: AI clusters are getting larger, links are moving from copper to optics, 2027 capacity is essentially booked, and large customers are booking into 2028. FY2028 EPS consensus is little changed over the past month while the stock rose about 27%, taking the forward P/E on FY28 EPS to about 16x, so the multiple is what moved. The full order book and long-term agreements are already in our report, so the zone is unchanged; the December 16 close of about $259 is above the zone and close to our base-case price.",
+   "src": [
+    {
+     "t": "Investing.com · BofA Securities upgrades Coherent stock rating on AI networking demand"
+    },
+    {
+     "t": "Yahoo Finance · Why Is Coherent Stock Climbing Today?"
+    }
+   ]
+  },
+  {
+   "what": "TD Cowen cut its rating from Buy to Hold",
+   "why": "The publicly reported reason is the new pay plan for executives and partners: on December 8 the company said it expects about $1.38B of equity-based compensation expense in 2026, about 90% of it for new performance stock units that pay out only if the share price averages at least $220 over 30 trading days. The expense is concentrated in 2026, so profit in later years may look higher than it otherwise would. 2027 EPS consensus is down about 0.1% over 7 days, so the multiple is what moved; the December 16 close of about $106 is inside our zone. Our scenario prices use 2028 ANI per share, and we first need to see how this expense is treated in ANI, so the zone is now under review.",
+   "src": [
+    {
+     "t": "SEC · Apollo 8-K (2026-12-08)"
+    },
+    {
+     "t": "GuruFocus · TD Cowen Downgrades Apollo (APO) to Hold on $1.38B Pay-Plan Charge"
+    }
+   ]
+  },
+  {
+   "what": "Wells Fargo cut its rating from Overweight to Equal Weight, the second downgrade in about a week after Wolfe Research",
+   "why": "The publicly reported reason is valuation: a low free cash flow yield and products that are relatively easy to substitute. The same 2027 outlook also lowered the benchmark P/E for the whole sector, citing higher interest rates and uncertainty over how long data center investment will last. 2027 EPS consensus is down about 0.2% over 7 days, so the multiple is what moved; the stock fell about 3.5% that day and closed near $315 on December 16, around the low end of our zone. The data center investment cycle is the reason the zone was already under review, and it stays that way.",
+   "src": [
+    {
+     "t": "TradingView / Seeking Alpha · Lennox, nVent upgraded by Wells Fargo as valuation takes precedence in industrial outlook"
+    },
+    {
+     "t": "MarketBeat · Eaton (NYSE:ETN) Shares Climb 5.3% - What's Next?"
+    }
+   ]
+  },
+  {
+   "what": "KeyBanc cut its rating from Sector Weight to Underweight",
+   "why": "The publicly reported reasons are slowing growth excluding acquisitions, tougher AI competition, and company budgets shifting to AI, cybersecurity and hardware; the firm also slightly lowered its revenue and free cash flow estimates. FY2028 EPS consensus is down about 0.1% over 7 days and has not followed, so for now it is mainly the multiple that moved; the December 16 close of about $157 is about 15% below December 8 and below our bear-case price of $191. Organic growth is the core assumption in our base case, so the zone stays under review and will be rewritten in our Q3 report.",
+   "src": [
+    {
+     "t": "NewsBreak / Benzinga · Salesforce Gets a Wall Street Downgrade As Growth Risks Mount"
+    },
+    {
+     "t": "Finexus · KeyBanc Cuts Salesforce to Underweight Amid AI-Driven Spend Shift and Slowing Organic Growth"
+    }
+   ]
   }
  ]
 }
