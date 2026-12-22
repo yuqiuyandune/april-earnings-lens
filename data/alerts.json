@@ -1111,6 +1111,26 @@
      "u": "https://api.finexus.net/api/news/earnings/138910/html"
     }
    ]
+  },
+  {
+   "t": "AEHR",
+   "on": "2026-12-21",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "FY2028 EPS 一致预期又显示 7 天上调约 22%，仍是数据源的旧比较值，近 7 天没有实际修正",
+   "why": "我们的每日记录显示一致预期从 11 月 9 日起一直是约 1.68 美元，这次触发和 11 月 18 日、12 月 4 日两条是同一次财报后修正。12 月 4 日以来公司只发布了参加 12 月 15 日投资者会议的公告，没有新订单、没有改指引，新闻里也没有评级变化。股价随半导体设备股波动，动的只是倍数，区间不复核。",
+   "src": [
+    {
+     "t": "Aehr Test Systems：参加 15th Annual NYC Summit 2026（2026-12-10）",
+     "u": "https://www.morningstar.com/news/accesswire/1551938msn/aehr-test-systems-to-participate-in-15th-annual-nyc-summit-2026"
+    },
+    {
+     "t": "Aehr Test Systems 新闻列表",
+     "u": "https://www.aehr.com/category/news/feed/"
+    }
+   ]
   }
  ]
 }

@@ -677,6 +677,18 @@
      "t": "Finexus · KeyBanc Cuts Salesforce to Underweight Amid AI-Driven Spend Shift and Slowing Organic Growth"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus again shows a 7-day rise of about 22%; this is still a stale comparison value at the data source, with no actual revision in the last 7 days",
+   "why": "Our daily record shows consensus at about $1.68 since November 9, so this trigger is the same post-earnings revision as the November 18 and December 4 items. Since December 4 the company has only announced its attendance at an investor conference on December 15, with no new orders, no guidance change and no rating changes reported in the news. The stock has moved with semiconductor equipment names, so only the multiple moved, and the zone is not under review.",
+   "src": [
+    {
+     "t": "Aehr Test Systems: To participate in the 15th Annual NYC Summit 2026 (2026-12-10)"
+    },
+    {
+     "t": "Aehr Test Systems news feed"
+    }
+   ]
   }
  ]
 }
