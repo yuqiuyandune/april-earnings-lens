@@ -1131,6 +1131,26 @@
      "u": "https://www.aehr.com/category/news/feed/"
     }
    ]
+  },
+  {
+   "t": "SMCI",
+   "on": "2026-12-24",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": true,
+   "what": "FY2028 EPS 一致预期显示 30 天上调约 24%，仍是数据源的旧比较值，近 30 天没有实际修正",
+   "why": "我们的每日记录显示 FY28 一致预期从 11 月 17 日起一直约 6.95 美元，这次触发和 11 月 19 日、12 月 8 日两条是同一次财报后上调。据报道公司 12 月 10 日在巴克莱科技会议上重申 FY27 营收 $720–820 亿的展望，没有改指引，近期新闻里也没有新的评级变化理由。12 月 17 日到 23 日股价随 AI 硬件股反弹约 29%，动的只是倍数；区间仍因应收账款、现金流和调查事项待复核。",
+   "src": [
+    {
+     "t": "24/7 Wall St · Super Micro Computer Has Surged 29% in a Week, Including 5% Today",
+     "u": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/"
+    },
+    {
+     "t": "Blockchain.News · Super Micro Computer (SMCI) Stock Price Prediction（2026-12-24）",
+     "u": "https://blockchain.news/news/20261224-price-prediction-target-smci-mizuho-cuts-as-smci-tests-resistance"
+    }
+   ]
   }
  ]
 }

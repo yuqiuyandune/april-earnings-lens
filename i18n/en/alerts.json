@@ -689,6 +689,18 @@
      "t": "Aehr Test Systems news feed"
     }
    ]
+  },
+  {
+   "what": "FY2028 EPS consensus shows a 30-day rise of about 24%; this is still a stale comparison value at the data source, with no actual revision in the last 30 days",
+   "why": "Our daily record shows FY28 consensus at about $6.95 since November 17, so this trigger is the same post-earnings revision as the November 19 and December 8 items. The company reportedly reaffirmed its FY27 revenue outlook of $72–82 billion at a Barclays technology conference on December 10, with no guidance change, and recent news gives no new reasons for rating changes. From December 17 to 23 the stock rebounded about 29% with AI hardware names, so only the multiple moved; the zone stays under review over receivables, cash flow and the investigation.",
+   "src": [
+    {
+     "t": "24/7 Wall St · Super Micro Computer Has Surged 29% in a Week, Including 5% Today"
+    },
+    {
+     "t": "Blockchain.News · Super Micro Computer (SMCI) Stock Price Prediction (2026-12-24)"
+    }
+   ]
   }
  ]
 }
