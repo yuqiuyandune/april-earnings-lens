@@ -1151,6 +1151,26 @@
      "u": "https://blockchain.news/news/20261224-price-prediction-target-smci-mizuho-cuts-as-smci-tests-resistance"
     }
    ]
+  },
+  {
+   "t": "FN",
+   "on": "2026-12-25",
+   "kind": "est",
+   "dir": "up",
+   "effect": "multiple",
+   "review": false,
+   "what": "FY2028 EPS 一致预期显示 30 天上调约 9%，是数据源的旧比较值，12 月 2 日以来没有新修正",
+   "why": "我们的每日记录显示 FY28 一致预期 11 月 10 日起约 24.0–24.1 美元，12 月 2 日以来一直约 24.0 美元，这次触发和 11 月 18 日、12 月 9 日两条是同一次财报后上调。近期新闻里没有新的指引、客户或评级变化。股价随光模块板块先涨后跌：12 月 17 日约 393 美元，12 月 22 日科技股回调时盘中约 346 美元，报道认为是板块风险偏好变化，不是公司自身消息。动的只是倍数，按 FY28 EPS 算的前瞻市盈率约 14–16 倍，区间不变。",
+   "src": [
+    {
+     "t": "GuruFocus · Fabrinet (FN) Stock Falls 8% in Tech Sell-Off",
+     "u": "https://www.gurufocus.com/news/9267903/fabrinet-fn-stock-falls-8-in-tech-selloff"
+    },
+    {
+     "t": "GuruFocus · Fabrinet (FN) Jumps 8.8%, GF Score 95/100",
+     "u": "https://www.gurufocus.com/news/9262920/fabrinet-fn-jumps-88-gf-score-95100"
+    }
+   ]
   }
  ]
 }
