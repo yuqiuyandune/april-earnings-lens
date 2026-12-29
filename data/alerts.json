@@ -1171,6 +1171,26 @@
      "u": "https://www.gurufocus.com/news/9262920/fabrinet-fn-jumps-88-gf-score-95100"
     }
    ]
+  },
+  {
+   "t": "MOD",
+   "on": "2026-12-28",
+   "kind": "est",
+   "dir": "up",
+   "effect": "eps",
+   "review": false,
+   "what": "FY2028 EPS 一致预期 30 天上调约 11%，来自 11 月底投资者日后的上调，近两周没有新上调",
+   "why": "我们的每日记录显示 FY28 一致预期 11 月 17 日约 9.42 美元，12 月 1 日升到约 10.59 美元，之后基本不变，12 月 28 日约 10.42 美元，最近一周反而小幅下调约 2%。这次触发和 11 月 26 日、12 月 12 日两条是同一轮上调，起因是投资者日给出的到 FY2029 的目标。12 月 23 日公司按收购规则披露了 CEO 给员工的视频讲话，说三星收购后会独立运营、保留品牌，仍预计 2027 年年中完成；没有新的指引。在每股 267.35 美元的现金收购价下，股价主要看交易能否完成，盈利预期变化对股价影响很小；区间仍因收购处于待复核。",
+   "src": [
+    {
+     "t": "Kalkine · Modexus CEO Neil Brinker addresses Samsung deal in employee video",
+     "u": "https://kalkine.com/news/announcements/modexus-ceo-neil-brinker-addresses-samsung-deal-in-employee-video"
+    },
+    {
+     "t": "Inside Arbitrage · Samsung to acquire Modexus for $14.50 billion",
+     "u": "https://www.insidearbitrage.com/2026/12/samsung-to-acquire-modexus-for-14-50-billion/"
+    }
+   ]
   }
  ]
 }
